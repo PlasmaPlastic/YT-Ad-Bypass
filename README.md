@@ -125,5 +125,5 @@ YT-Ad-Bypass/
 ├── background.js    # Listens for the hotkey command
 └── content.js       # Ad detection and bypass logic
 ```
-
+A follow gives me the motivation to keep going!
 

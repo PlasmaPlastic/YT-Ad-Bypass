@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "YT Ad Bypass - Back/Forward",
+  "version": "1.0.0",
+  "description": "Press Alt+A to bypass YouTube ads using back/forward trick",
+  "permissions": ["activeTab"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "bypass-ad": {
+      "suggested_key": {
+        "default": "Alt+A",
+        "mac": "Alt+A"
+      },
+      "description": "Repeat back/forward until ad is gone"
+    }
+  }
+}
